@@ -291,7 +291,7 @@ Google en el dispositivo, para no volver a preguntártelo en cada arranque.</p>
 """),
 
  dict(slug="all-in-ingles", nombre="All in Inglés", pkg="liquidsun.all.ingles",
-  fecha="10 de octubre de 2026",
+  fecha="3 de diciembre de 2026",
   claim="Tarjetas, gramática, libros con diccionario y simulacros del B1, todo en una app.",
   cuerpo="""
 <h2>Resumen en tres frases</h2>
@@ -301,9 +301,10 @@ y tus notas se quedan en el teléfono</strong>.</p>
 <p>Solo sale del teléfono lo imprescindible para funcionar: la palabra que buscas cuando la
 app no la conoce, el libro que eliges descargar y, mientras usas el micrófono, tu voz al
 servicio de reconocimiento del propio sistema.</p>
-<p>Esta versión no muestra publicidad ni lleva analítica ni informes de errores. Si una versión
-futura incluye publicidad, esta política se actualizará antes de publicarla. La corrección con IA
-solo funciona si tú pones tu propia clave.</p>
+<p>La versión gratuita muestra anuncios de Google AdMob, que trata un identificador de publicidad
+de tu dispositivo según lo que elijas en la ventana de consentimiento; con Premium no hay anuncios.
+La app no lleva analítica propia ni informes de errores, y la corrección con IA solo funciona si tú
+pones tu propia clave.</p>
 </div>
 
 <h2>Qué datos trata la aplicación</h2>
@@ -313,6 +314,7 @@ solo funciona si tú pones tu propia clave.</p>
 <tr><td>Libros que subes o descargas y palabras que guardas</td><td>Leer con diccionario</td><td>Solo en tu dispositivo</td></tr>
 <tr><td>Tu nombre (opcional) y lo que escribas como «tu porqué»</td><td>Saludarte y recordártelo</td><td>Solo en tu dispositivo</td></tr>
 <tr><td>Palabras o frases que consultas al leer</td><td>Traducirlas cuando el diccionario interno no las tiene</td><td>MyMemory y dictionaryapi.dev (ver abajo)</td></tr>
+<tr><td>Identificador de publicidad, datos del dispositivo, dirección IP e interacción con los anuncios (solo en la versión gratuita)</td><td>Mostrar y medir anuncios y prevenir el fraude</td><td>Google AdMob (ver «Anuncios y consentimiento»)</td></tr>
 <tr><td>Tu voz, mientras usas el micrófono</td><td>Corregir la pronunciación y transcribir el Speaking</td><td>El reconocimiento de voz de tu teléfono (normalmente Google)</td></tr>
 </table>
 
@@ -328,9 +330,26 @@ Ajustes para ampliar el cupo diario, se envía con cada consulta.
 palabra consultada.</li>
 <li><strong>Project Gutenberg</strong> — los libros del catálogo que eliges descargar.
 (<a href="https://www.gutenberg.org/policy/privacy_policy.html">política de Project Gutenberg</a>)</li>
+<li><strong>Google AdMob</strong> (Google Ireland Ltd.) — los anuncios de la versión gratuita y la
+ventana de consentimiento.
+(<a href="https://policies.google.com/technologies/partner-sites">cómo usa Google los datos</a>)</li>
+<li><strong>Google Play</strong> — la compra de Premium y la ventana de valoración.</li>
 </ul>
 <p>Puedes apagar las consultas por internet en <em>Ajustes</em>: la app sigue funcionando con
 su diccionario interno. Ninguna de esas consultas lleva tu progreso, tus notas ni tu nombre.</p>
+
+<h2>Anuncios y consentimiento</h2>
+<p>La versión gratuita muestra anuncios de Google AdMob: un banner en la parte de abajo (nunca
+mientras lees ni durante un simulacro) y, como mucho, un anuncio a pantalla completa al terminar
+un simulacro. La primera vez que abres la app en el Espacio Económico Europeo, el Reino Unido o
+Suiza aparece la ventana de consentimiento de Google, donde eliges si aceptas anuncios
+personalizados. Puedes cambiarlo cuando quieras en <em>Más → Privacidad de los anuncios</em>, y
+restablecer o eliminar el identificador de publicidad en los ajustes de Android. Con Premium no se
+cargan anuncios.</p>
+<p>Base legal: el funcionamiento de la app y las consultas que pides, por ejecución del servicio
+que solicitas; los anuncios personalizados, por tu consentimiento, que puedes retirar en cualquier
+momento; los anuncios no personalizados y la prevención del fraude, por el interés legítimo de
+mantener la app gratuita.</p>
 
 <h2>Voz y micrófono</h2>
 <p>El narrador usa la voz del propio teléfono, sin enviar nada. El micrófono solo se activa
@@ -361,7 +380,9 @@ envía a ninguna parte por su cuenta.</p>
 <h2>Conservación</h2>
 <p>Los datos permanecen en tu dispositivo hasta que borras los datos de la aplicación o la
 desinstalas, que los elimina por completo. Antes de cambiar de móvil, haz una copia de
-seguridad desde Ajustes.</p>
+seguridad desde Ajustes. Tu respuesta a la ventana de consentimiento la guarda el propio componente
+de Google en el dispositivo; lo que reciben Google y los demás servicios se rige por sus propias
+políticas.</p>
 """),
 
  dict(slug="musica", nombre="All in Música", pkg="com.liquidsun.musica",
