@@ -17,11 +17,16 @@ APPS = [("Más Barato", "com.liquidsun.masbarato", "precios, cantidades y oferta
         ("Dividir Cuenta", "com.liquidsun.dividir", "importes de la cuenta y los nombres que escribes para repartirla"),
         ("Tallas", "com.liquidsun.tallas", "la última talla que consultaste"),
         ("Intervalos", "com.liquidsun.intervalos", "tus ajustes de entrenamiento y el historial de sesiones"),
-        ("Lupa con Luz", "com.liquidsun.lupa", "el aumento y el filtro de color que elegiste")]
+        ("Lupa con Luz", "com.liquidsun.lupa", "el aumento y el filtro de color que elegiste"),
+        ("Luna", "com.liquidsun.luna", "la ciudad o la ubicación que elegiste y la última pestaña abierta"),
+        ("Hora Dorada", "com.liquidsun.horadorada", "la ciudad o la ubicación que elegiste y los datos de tus calculadoras"),
+        ("Decibelios", "com.liquidsun.decibelios", "el ajuste de calibración"),
+        ("Nivel", "com.liquidsun.nivel", "la calibración y el modo elegido"),
+        ("Cuenta Atrás", "com.liquidsun.cuentaatras", "tus eventos (nombre, fecha, emoji y color)")]
 filas = "\n".join(f"<tr><td>{n}</td><td><code>{p}</code></td><td>{d}</td></tr>" for n, p, d in APPS)
 
-APP = dict(slug="utilidades", nombre="Utilidades de Liquid Sun", pkg="", fecha="8 de diciembre de 2026",
- claim="Más Barato, Factura Autónomo, Días Hábiles, Consumo Eléctrico, Dividir Cuenta, Tallas, Intervalos y Lupa con Luz.",
+APP = dict(slug="utilidades", nombre="Utilidades de Liquid Sun", pkg="", fecha="9 de diciembre de 2026",
+ claim="Más Barato, Factura Autónomo, Días Hábiles, Consumo Eléctrico, Dividir Cuenta, Tallas, Intervalos, Lupa con Luz, Luna, Hora Dorada, Decibelios, Nivel y Cuenta Atrás.",
  cuerpo=f"""
 <h2>Resumen</h2>
 <div class="box">
@@ -37,7 +42,22 @@ No tienen compras ni suscripciones.</p>
 {filas}
 </table>
 <p>Esos datos se guardan en el almacenamiento interno de la aplicación, en tu dispositivo. No tienen
-analítica propia, no usan tu ubicación y no envían informes de uso.</p>
+analítica propia y no envían informes de uso.</p>
+
+<h2>Luna y Hora Dorada: la ubicación</h2>
+<p>Si pulsas <em>Usar mi ubicación</em>, Luna y Hora Dorada piden tu <strong>ubicación aproximada</strong>
+una vez para calcular en el teléfono la salida y la puesta del sol y de la luna. La guardan redondeada en
+tu móvil y no la envían a ningún sitio. También puedes elegir una ciudad de la lista sin dar ningún permiso.</p>
+
+<h2>Decibelios: el micrófono</h2>
+<p>Decibelios usa el <strong>micrófono</strong> solo mientras mides, para calcular el volumen. No graba,
+no guarda y no envía ningún sonido. Android muestra su propio indicador mientras el micrófono está en uso.</p>
+
+<h2>Nivel y Hora Dorada: los sensores</h2>
+<p>Nivel usa el acelerómetro y Hora Dorada la brújula del teléfono, solo en pantalla y sin guardar nada.</p>
+
+<h2>Cuenta Atrás: el widget</h2>
+<p>El widget de la pantalla de inicio lee tus eventos del almacenamiento de la propia aplicación, en tu móvil.</p>
 
 <h2>Lupa con Luz: la cámara</h2>
 <p>Lupa con Luz usa la <strong>cámara</strong> (y su linterna) solo para mostrar en pantalla la imagen
@@ -72,6 +92,8 @@ anuncios.</strong></p>
 <ul>
 <li><strong>Internet</strong>: solo para los anuncios.</li>
 <li><strong>Cámara</strong> (solo Lupa con Luz): para la lupa y la linterna, mientras la tienes abierta.</li>
+<li><strong>Ubicación aproximada</strong> (Luna y Hora Dorada, opcional): para los cálculos astronómicos, en el móvil.</li>
+<li><strong>Micrófono</strong> (solo Decibelios): para medir el volumen mientras mides.</li>
 <li><strong>Vibración</strong> (Intervalos): para los avisos del temporizador.</li>
 </ul>
 
@@ -81,7 +103,7 @@ ejemplo, <em>Historial &rsaquo; Borrar el historial</em>), borras los datos de l
 ajustes de Android o la desinstalas. Lo que recibe Google AdMob se rige por su propia política.</p>
 
 <h2>Cálculos orientativos</h2>
-<p>Los resultados (impuestos, plazos, consumos, tallas) son orientativos y no sustituyen el consejo de
+<p>Los resultados (impuestos, plazos, festivos, consumos, tallas, ruido, ángulos, horarios de luz) son orientativos y no sustituyen el consejo de
 un profesional ni el calendario oficial. Estas aplicaciones son independientes y no están vinculadas a
 ninguna administración pública ni a ninguna marca o comercio.</p>
 """)
