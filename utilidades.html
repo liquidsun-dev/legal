@@ -31,9 +31,9 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 <div class="w">
 <h1>Política de privacidad</h1>
 <p class="sub"><strong>Utilidades de Liquid Sun</strong></p>
-<p class="sub">Más Barato, Factura Autónomo, Días Hábiles, Consumo Eléctrico, Dividir Cuenta, Tallas, Intervalos, Lupa con Luz, Luna, Hora Dorada, Decibelios, Nivel y Cuenta Atrás.</p>
+<p class="sub">Más Barato, Factura Autónomo, Días Hábiles, Consumo Eléctrico, Dividir Cuenta, Tallas, Intervalos, Lupa con Luz, Luna, Hora Dorada, Decibelios, Nivel, Cuenta Atrás, Adjuntos de Trámite, Marcador de Mesa, Luxómetro, Detector de Imanes y Metales, Temporizadores de Cocina, Dónde Aparqué y Escalar Recetas.</p>
 <p class="meta">Editor: Liquid Sun · Responsable del tratamiento: Juan Antonio Hernández López<br>Contacto:
-<a href="mailto:liquidsun.dev@gmail.com">liquidsun.dev@gmail.com</a> · Última actualización: 9 de diciembre de 2026</p>
+<a href="mailto:liquidsun.dev@gmail.com">liquidsun.dev@gmail.com</a> · Última actualización: 10 de diciembre de 2026</p>
 
 <h2>Resumen</h2>
 <div class="box">
@@ -59,6 +59,13 @@ No tienen compras ni suscripciones.</p>
 <tr><td>Decibelios</td><td><code>com.liquidsun.decibelios</code></td><td>el ajuste de calibración</td></tr>
 <tr><td>Nivel</td><td><code>com.liquidsun.nivel</code></td><td>la calibración y el modo elegido</td></tr>
 <tr><td>Cuenta Atrás</td><td><code>com.liquidsun.cuentaatras</code></td><td>tus eventos (nombre, fecha, emoji y color)</td></tr>
+<tr><td>Adjuntos de Trámite</td><td><code>com.liquidsun.adjuntos</code></td><td>el límite de tamaño elegido y la lista de PDF creados (nombre, páginas y peso)</td></tr>
+<tr><td>Marcador de Mesa</td><td><code>com.liquidsun.marcador</code></td><td>los jugadores, los puntos de la partida en curso, el historial de partidas y tus contadores</td></tr>
+<tr><td>Luxómetro</td><td><code>com.liquidsun.luxometro</code></td><td>la calibración y las mediciones que guardas</td></tr>
+<tr><td>Detector de Imanes y Metales</td><td><code>com.liquidsun.imanes</code></td><td>el umbral y si quieres sonido o vibración</td></tr>
+<tr><td>Temporizadores de Cocina</td><td><code>com.liquidsun.cocina</code></td><td>tus temporizadores (nombre y hora de fin) y tus tiempos rápidos</td></tr>
+<tr><td>Dónde Aparqué</td><td><code>com.liquidsun.aparcado</code></td><td>la posición del coche, la nota, la foto y la hora de la zona azul</td></tr>
+<tr><td>Escalar Recetas</td><td><code>com.liquidsun.recetas</code></td><td>las recetas que guardas (nombre, ingredientes y raciones)</td></tr>
 </table>
 <p>Esos datos se guardan en el almacenamiento interno de la aplicación, en tu dispositivo. No tienen
 analítica propia y no envían informes de uso.</p>
@@ -68,12 +75,30 @@ analítica propia y no envían informes de uso.</p>
 una vez para calcular en el teléfono la salida y la puesta del sol y de la luna. La guardan redondeada en
 tu móvil y no la envían a ningún sitio. También puedes elegir una ciudad de la lista sin dar ningún permiso.</p>
 
+<h2>Dónde Aparqué: la ubicación precisa y la foto</h2>
+<p>Cuando pulsas <em>Guardar dónde he aparcado</em>, Dónde Aparqué pide tu <strong>ubicación precisa</strong>
+una vez para apuntar dónde está el coche, y la usa mientras la tienes abierta para indicarte la distancia
+y la dirección. Se guarda solo en tu móvil y no se envía a ningún sitio. Si pulsas <em>Ruta</em>,
+la posición del coche se abre en la aplicación de mapas que elijas. Si haces una foto del sitio, se hace con
+la cámara de Android, se reduce y se guarda solo en el almacenamiento de la aplicación.</p>
+
+<h2>Adjuntos de Trámite: tus fotos</h2>
+<p>Adjuntos de Trámite usa solo las fotos que tú eliges o haces para crear el PDF en el teléfono. Las
+fotos y el PDF no se envían a ningún sitio: el PDF se guarda en tu carpeta de Descargas o se entrega al
+menú <em>Compartir</em> de Android cuando tú lo pides.</p>
+
+<h2>Temporizadores de Cocina y Dónde Aparqué: las notificaciones</h2>
+<p>Para avisarte con la aplicación cerrada (un temporizador que termina o la zona azul que se acaba),
+estas aplicaciones programan una alarma en el propio teléfono y muestran una <strong>notificación</strong>.
+No usan ningún servidor ni notificaciones enviadas desde internet.</p>
+
 <h2>Decibelios: el micrófono</h2>
 <p>Decibelios usa el <strong>micrófono</strong> solo mientras mides, para calcular el volumen. No graba,
 no guarda y no envía ningún sonido. Android muestra su propio indicador mientras el micrófono está en uso.</p>
 
-<h2>Nivel y Hora Dorada: los sensores</h2>
-<p>Nivel usa el acelerómetro y Hora Dorada la brújula del teléfono, solo en pantalla y sin guardar nada.</p>
+<h2>Nivel, Hora Dorada, Luxómetro y Detector de Imanes: los sensores</h2>
+<p>Nivel usa el acelerómetro, Hora Dorada la brújula, Luxómetro el sensor de luz y el Detector de Imanes
+y Metales el magnetómetro del teléfono, solo en pantalla. No envían ninguna lectura a ninguna parte.</p>
 
 <h2>Cuenta Atrás: el widget</h2>
 <p>El widget de la pantalla de inicio lee tus eventos del almacenamiento de la propia aplicación, en tu móvil.</p>
@@ -113,7 +138,9 @@ anuncios.</strong></p>
 <li><strong>Cámara</strong> (solo Lupa con Luz): para la lupa y la linterna, mientras la tienes abierta.</li>
 <li><strong>Ubicación aproximada</strong> (Luna y Hora Dorada, opcional): para los cálculos astronómicos, en el móvil.</li>
 <li><strong>Micrófono</strong> (solo Decibelios): para medir el volumen mientras mides.</li>
-<li><strong>Vibración</strong> (Intervalos): para los avisos del temporizador.</li>
+<li><strong>Ubicación precisa</strong> (solo Dónde Aparqué, opcional): para guardar dónde está el coche y guiarte hasta él, en el móvil.</li>
+<li><strong>Notificaciones y alarmas</strong> (Temporizadores de Cocina y Dónde Aparqué): para avisarte a la hora aunque la aplicación esté cerrada.</li>
+<li><strong>Vibración</strong> (Intervalos, Marcador de Mesa, Detector de Imanes, Temporizadores de Cocina y Dónde Aparqué): para los avisos.</li>
 </ul>
 
 <h2>Conservación y borrado</h2>
@@ -122,7 +149,7 @@ ejemplo, <em>Historial &rsaquo; Borrar el historial</em>), borras los datos de l
 ajustes de Android o la desinstalas. Lo que recibe Google AdMob se rige por su propia política.</p>
 
 <h2>Cálculos orientativos</h2>
-<p>Los resultados (impuestos, plazos, festivos, consumos, tallas, ruido, ángulos, horarios de luz) son orientativos y no sustituyen el consejo de
+<p>Los resultados (impuestos, plazos, festivos, consumos, tallas, ruido, ángulos, horarios de luz, lux, campo magnético, cantidades de receta) son orientativos y no sustituyen el consejo de
 un profesional ni el calendario oficial. Estas aplicaciones son independientes y no están vinculadas a
 ninguna administración pública ni a ninguna marca o comercio.</p>
 
