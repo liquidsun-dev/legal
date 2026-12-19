@@ -5,7 +5,7 @@
 
 | Campo | Valor |
 |---|---|
-| Última actualización | 2026-11-25 |
+| Última actualización | 2026-12-19 |
 | Actualizado por (sesión/rama) | sesión lanzada desde Etiquetas (tarea 14 de su PLAN-PLAY) — `main` |
 | Tipo de app | **No es una app.** Web estática pública (GitHub Pages) con las políticas de privacidad de las apps de Liquid Sun, generadas por `gen.py` (una sola plantilla y una sola sección de derechos RGPD). Incluye `PUBLICIDAD.md`, un aviso permanente sobre cómo declarar anuncios. |
 | **% listo para publicar** | 60 % (completitud para su propósito) |
@@ -72,3 +72,4 @@
 | 2026-11-17 | **Aviso legal (LSSI-CE)** en todas las políticas y en el índice: titular, NIF y domicilio (dirección verificada en Google Payments; NIF dado por el usuario). En `gen.py` (plantilla, también la usa `gen-servidor.py`) y a mano en `minutero.html` y `sol-en.html` | 60% |
 | 2026-11-23 | Política de **Cuida** (`cuida.html`, `com.liquidsun.cuida`): sin servidor, datos de salud solo en el móvil, compartir solo con el menú Compartir, AdMob (banner, pantalla completa, apertura y recompensa) con UMP, Premium por Play Billing, avisos locales, no es producto sanitario. Generada con `gen-cuida.py`, enlazada en `index.html` y publicada | 60% |
 | 2026-11-25 | Política de **Etiquetas de Envío y Vídeo** (`etiquetas.html` + `etiquetas-en.html`, `com.liquidsun.etiquetas`): todo en el móvil, vídeos/fotos solo a la galería o por Compartir, permisos de cámara, micrófono, almacenamiento (Android ≤ 9) y portapapeles, Premium por suscripción de Play con sello de autenticidad (clave en Android Keystore; solo el SHA-256 del acta va a FreeTSA, DigiCert y OpenTimestamps), AdMob con UMP. Generada con `gen-etiquetas.py`, inglés a mano, enlazadas en `index.html`. El modo «Móvil y PC» no se declara porque no está en la versión de Play: si llega a publicarse, hay que añadirlo antes | 60% |
+| 2026-12-19 | Política de **Petwise** (`petwise.html`, `com.liquidsun.petwise`): todo en el móvil, sin internet, sin anuncios ni compras, ubicación solo en paseos con GPS, aviso diario local, copias cifradas opcionales, copia automática de Android desactivada, no es servicio veterinario. Generada con `gen-petwise.py`, enlazada en `index.html` y publicada | 60% |
