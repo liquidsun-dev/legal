@@ -31,76 +31,65 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 <div class="w">
 <h1>Política de privacidad</h1>
 <p class="sub"><strong>Ping Silver</strong> — <code>com.liquidsun.pingsilver</code></p>
-<p class="sub">Analiza el sonido de una moneda al golpearla y lo compara con una biblioteca de firmas acústicas.</p>
+<p class="sub">Identifica monedas por su sonido y sus medidas, y ayuda a comprobar su metal.</p>
 <p class="meta">Editor: Liquid Sun · Responsable del tratamiento: Juan Antonio Hernández López<br>Contacto:
-<a href="mailto:liquidsun.dev@gmail.com">liquidsun.dev@gmail.com</a> · Última actualización: 10 de octubre de 2026</p>
+<a href="mailto:liquidsun.dev@gmail.com">liquidsun.dev@gmail.com</a> · Última actualización: 23 de diciembre de 2026</p>
 
 <h2>Resumen en tres frases</h2>
 <div class="box">
-<p>El micrófono <strong>solo se activa cuando pulsas el botón de escuchar</strong>, y se libera al salir de
-esa pantalla o al pasar la app a segundo plano.</p>
+<p>El micrófono <strong>solo se activa cuando pulsas «Escuchar»</strong>, y se libera al terminar o al
+pasar la app a segundo plano.</p>
 <p><strong>No se graba audio y no se sube audio a ninguna parte.</strong> Del sonido solo se extraen
-números: frecuencias de resonancia y tiempo de caída.</p>
-<p>Lo único que sale del dispositivo es lo que exige la publicidad, y solo si tú lo autorizas.</p>
+números: las notas que da la moneda.</p>
+<p>No hay cuentas ni servidor propio. Lo único que sale del dispositivo es lo que necesita la
+publicidad.</p>
 </div>
 
 <h2>Qué datos trata la aplicación</h2>
 <table>
 <tr><th>Dato</th><th>Para qué</th><th>Dónde acaba</th></tr>
-<tr><td>Sonido captado por el micrófono</td><td>Calcular en el momento las frecuencias y el decaimiento</td><td>Se procesa y se descarta. No se almacena</td></tr>
-<tr><td>Medidas resultantes (números)</td><td>Comparar la moneda con la biblioteca</td><td>Solo en tu dispositivo</td></tr>
-<tr><td>Fotos que añadas a una ficha</td><td>Documentar la pieza</td><td>Solo en tu dispositivo</td></tr>
-<tr><td>Modelo del dispositivo</td><td>Corregir el sesgo del micrófono al calibrar con una moneda patrón</td><td>Solo en tu dispositivo</td></tr>
-<tr><td>Identificador de publicidad</td><td>Mostrar anuncios</td><td>Google AdMob, solo con tu consentimiento</td></tr>
+<tr><td>Sonido captado por el micrófono</td><td>Calcular en el momento las notas de la moneda</td><td>Se procesa y se descarta. No se almacena</td></tr>
+<tr><td>Medidas y pesos que anotas</td><td>Identificar la moneda y comprobar su metal</td><td>Solo en la memoria de tu dispositivo. No se guardan al cerrar la app</td></tr>
+<tr><td>Notas de las monedas que confirmas</td><td>Reconocerlas mejor la próxima vez</td><td>Solo en tu dispositivo. Puedes borrarlas con «Olvidar sonido»</td></tr>
+<tr><td>Ajustes: calibración de la pantalla, idioma, pruebas desbloqueadas y número de usos</td><td>No tener que repetirlos y no pedir una valoración antes de tiempo</td><td>Solo en tu dispositivo</td></tr>
+<tr><td>Identificador de publicidad, dirección IP (de la que se deduce una ubicación aproximada), interacción con los anuncios y diagnósticos</td><td>Mostrar anuncios, medirlos y evitar fraudes</td><td>Google AdMob</td></tr>
 </table>
 
 <h2>Publicidad</h2>
-<p>La aplicación es gratuita y se financia con anuncios de <strong>Google AdMob</strong>. Antes de mostrar
-ningún anuncio, la app te pide consentimiento mediante el formulario oficial de Google
-(User Messaging Platform), tal y como exige la normativa europea.</p>
-<p>Puedes cambiar o retirar tu consentimiento en cualquier momento desde las opciones de
-privacidad dentro de la propia aplicación. Si lo rechazas, seguirás viendo anuncios, pero
-no personalizados.</p>
-<p>Para mostrarlos, el SDK de AdMob accede al <strong>identificador de publicidad</strong> del dispositivo y
-al estado de la conexión. Ese identificador puedes restablecerlo o eliminarlo cuando quieras
+<p>La aplicación es gratuita y se financia con anuncios de <strong>Google AdMob</strong>: un banner y
+vídeos que tú decides ver para desbloquear pruebas extra.</p>
+<p>En el Espacio Económico Europeo, el Reino Unido y Suiza, la app te pide consentimiento antes de
+mostrar ningún anuncio, con el formulario oficial de Google (User Messaging Platform). Puedes
+cambiarlo o retirarlo cuando quieras en Ayuda → «Opciones de privacidad de los anuncios». Si lo
+rechazas, verás como mucho anuncios no personalizados.</p>
+<p>El <strong>identificador de publicidad</strong> del dispositivo puedes restablecerlo o eliminarlo
 desde los ajustes de Android, en Privacidad → Anuncios.</p>
 <p>El tratamiento que Google hace de esos datos se rige por su propia política:
 <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
-<p>La publicidad es lo <strong>único</strong> que envía datos fuera del dispositivo. El análisis acústico, las
-medidas, las fichas y las fotos no pasan por ella ni se comparten con el anunciante.</p>
-
-<h2>Fotos</h2>
-<p>Las fotos se eligen con el selector del sistema, así que la aplicación no necesita permiso de
-cámara ni acceso a toda tu galería: solo recibe la imagen que tú seleccionas.</p>
-<p>Antes de guardarlas, la app las recomprime en el propio teléfono. Ese paso <strong>elimina todos los
-metadatos EXIF</strong>, incluida la geolocalización: una foto de una moneda no lleva pegado dónde se
-tomó.</p>
+<p>La publicidad es lo <strong>único</strong> con lo que la aplicación envía datos fuera del dispositivo.
+Ni el sonido, ni las medidas, ni las monedas que identificas se comparten con el anunciante.</p>
 
 <h2>Permisos que pide la aplicación</h2>
 <ul>
-<li><strong>Micrófono</strong> — imprescindible para analizar el sonido de la moneda. Android muestra su indicador mientras está activo.</li>
-<li><strong>Internet y estado de la conexión</strong> — para la publicidad y para actualizar la biblioteca de referencia.</li>
-<li><strong>Identificador de publicidad</strong> — lo añade el SDK de AdMob; se usa solo si aceptas los anuncios.</li>
+<li><strong>Micrófono</strong> — para escuchar la moneda. Android muestra su indicador mientras está activo. Sin él puedes seguir identificando por las medidas.</li>
+<li><strong>Internet y estado de la conexión</strong> — para la publicidad.</li>
+<li><strong>Identificador de publicidad</strong> — lo añade el SDK de AdMob.</li>
 </ul>
 
-<h2>Funciones comunitarias</h2>
-<p>La aplicación está diseñada para compartir mediciones entre usuarios, pero <strong>esa parte todavía no
-está activa</strong>. En la versión actual el análisis es íntegramente local: ni las medidas, ni las
-fichas, ni las fotos, ni los anuncios de compraventa salen de tu teléfono.</p>
-<p>Cuando se active, tratará datos de otra forma y hará falta explicarlo aquí. Siguiendo lo que
-dice el apartado «Cambios en esta política», esta página se actualizará <strong>antes</strong> de publicar esa
-versión, no después.</p>
+<h2>Recomendar y valorar la app</h2>
+<p>«Recomendar la app» abre el menú de compartir de Android con un enlace a Google Play: tú eliges a
+quién se lo mandas y la app no lo sabe. La valoración la gestiona Google Play.</p>
 
 <h2>Lo que esta aplicación no es</h2>
-<p>El análisis acústico es <strong>orientativo</strong>. No es un peritaje ni un certificado de
+<p>El resultado es <strong>orientativo</strong>. No es un peritaje ni un certificado de
 autenticidad, y no sustituye la opinión de un profesional. Ninguna decisión de compra o
-venta debería basarse únicamente en su resultado.</p>
+venta debería basarse únicamente en él.</p>
 
 <h2>Conservación</h2>
-<p>Las medidas y las fotos se guardan en el almacenamiento local de la aplicación hasta que
-tú las borras. Al desinstalarla, se eliminan.</p>
+<p>Lo que la app guarda en tu dispositivo permanece hasta que lo borras. Al desinstalarla, se elimina.</p>
 <p>Tu respuesta al formulario de consentimiento de anuncios la guarda el propio componente de
 Google en el dispositivo, para no volver a preguntártelo en cada arranque.</p>
+<p><a href="./pingsilver-en.html">English version</a></p>
 
 <h2>Tus derechos</h2>
 <p>El Reglamento General de Protección de Datos te reconoce el derecho a acceder a tus datos,
