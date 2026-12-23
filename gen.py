@@ -237,7 +237,8 @@ publicidad.</p>
 <table>
 <tr><th>Dato</th><th>Para qué</th><th>Dónde acaba</th></tr>
 <tr><td>Sonido captado por el micrófono</td><td>Calcular en el momento las notas de la moneda</td><td>Se procesa y se descarta. No se almacena</td></tr>
-<tr><td>Medidas y pesos que anotas</td><td>Identificar la moneda y comprobar su metal</td><td>Solo en la memoria de tu dispositivo. No se guardan al cerrar la app</td></tr>
+<tr><td>Medidas y pesos que anotas</td><td>Identificar la moneda y comprobar su metal</td><td>Solo en la memoria de tu dispositivo. No se guardan al cerrar la app, salvo que las guardes en una moneda tuya</td></tr>
+<tr><td>«Mis monedas»: nombre, país, composición, medidas y notas de las monedas que guardas</td><td>Tener tu propia biblioteca y reconocerlas después</td><td>Solo en tu dispositivo. Puedes borrarlas en Monedas → Editar. Salen de él únicamente si tú compartes el archivo</td></tr>
 <tr><td>Notas de las monedas que confirmas</td><td>Reconocerlas mejor la próxima vez</td><td>Solo en tu dispositivo. Puedes borrarlas con «Olvidar sonido»</td></tr>
 <tr><td>Ajustes: calibración de la pantalla, idioma, pruebas desbloqueadas y número de usos</td><td>No tener que repetirlos y no pedir una valoración antes de tiempo</td><td>Solo en tu dispositivo</td></tr>
 <tr><td>Identificador de publicidad, dirección IP (de la que se deduce una ubicación aproximada), interacción con los anuncios y diagnósticos</td><td>Mostrar anuncios, medirlos y evitar fraudes</td><td>Google AdMob</td></tr>
@@ -265,6 +266,8 @@ Ni el sonido, ni las medidas, ni las monedas que identificas se comparten con el
 </ul>
 
 <h2>Recomendar y valorar la app</h2>
+<p>«Compartir mis monedas» crea un archivo con las monedas que has guardado y abre el menú de compartir de
+Android: tú eliges a quién se lo mandas. No pasa por ningún servidor nuestro.</p>
 <p>«Recomendar la app» abre el menú de compartir de Android con un enlace a Google Play: tú eliges a
 quién se lo mandas y la app no lo sabe. La valoración la gestiona Google Play.</p>
 
