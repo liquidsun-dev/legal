@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # Borrador de la política de privacidad de Petnario con la plantilla de C:\dev\legal (gen.py).
-# Genera petnario.html en C:\dev\legal y la añade a index.html (como gen-cuida.py). Copia de C:\dev\Petwise\play\gen-privacidad.py.
+# Genera petnario.html en C:\dev\legal y la añade a index.html (como gen-cuida.py). Versión con anuncios (73); la anterior, sin anuncios, está en C:\dev\Petwise\play\gen-privacidad.py.
 import os
 from pathlib import Path
 here = Path(r"C:\dev\legal")
@@ -16,9 +16,9 @@ APP = dict(slug="petnario", nombre="Petnario", pkg="com.liquidsun.petnario", fec
 <h2>Resumen</h2>
 <div class="box">
 <p><strong>Todo lo que anotas en Petnario se guarda solo en tu teléfono.</strong> No hay cuenta de
-usuario ni servidor: la aplicación no tiene acceso a internet, así que nosotros no recibimos, no vemos
-y no guardamos ningún dato tuyo ni de tus mascotas.</p>
-<p>La aplicación es gratuita, <strong>sin anuncios y sin compras</strong>.</p>
+usuario ni servidor nuestro: no recibimos, no vemos y no guardamos ningún dato tuyo ni de tus mascotas.</p>
+<p>La aplicación es gratuita, <strong>sin compras</strong>, y <strong>se financia con anuncios</strong> de
+Google AdMob. Es lo único para lo que usa internet, y Google no recibe tus registros.</p>
 </div>
 
 <h2>Qué datos trata la aplicación</h2>
@@ -28,7 +28,23 @@ y no guardamos ningún dato tuyo ni de tus mascotas.</p>
 <tr><td>Registros: paseos, comidas, peso, vacunas, citas, gastos, notas, mediciones y progreso de las lecturas</td><td>Llevar el diario y la agenda</td><td>Solo en tu dispositivo</td></tr>
 <tr><td>Contactos que anotas (clínica, cuidador) y número de microchip</td><td>Tenerlos a mano en una urgencia</td><td>Solo en tu dispositivo</td></tr>
 <tr><td>Ubicación precisa o aproximada, solo si inicias un paseo con GPS</td><td>Calcular la distancia y, si lo decides, guardar el recorrido</td><td>Solo en tu dispositivo</td></tr>
+<tr><td>Dirección IP (permite estimar una zona aproximada), identificador de publicidad y otros identificadores del dispositivo, interacción con la aplicación y con los anuncios, y datos de diagnóstico</td><td>Mostrar y medir anuncios, analizarlos y evitar fraudes</td><td>Google AdMob, según tu elección de consentimiento</td></tr>
 </table>
+
+<h2>Publicidad</h2>
+<p>La aplicación muestra anuncios de <strong>Google AdMob</strong>: un banner en listas y galerías; un anuncio
+a pantalla completa, como mucho tres veces al día, al terminar una lección o un paseo; y vídeos que tú decides
+ver para abrir contenido, crear un informe en PDF o quitar los demás anuncios durante 24 horas. No hay anuncios
+en salud, urgencias ni tóxicos.</p>
+<p>Si estás en el Espacio Económico Europeo, el Reino Unido o Suiza, antes de pedir ningún anuncio la
+aplicación te muestra el formulario oficial de Google (User Messaging Platform) para que elijas. Puedes
+cambiar esa decisión cuando quieras en <em>Ayuda &rsaquo; Anuncios &rsaquo; Opciones de privacidad de los anuncios</em>.</p>
+<p>Puedes reiniciar o eliminar tu identificador de publicidad en los ajustes de Android, en <em>Google &rsaquo;
+Anuncios</em>. El tratamiento que hace Google se rige por su política:
+<a href="https://policies.google.com/privacy">policies.google.com/privacy</a> y
+<a href="https://policies.google.com/technologies/ads">página de Google sobre publicidad</a>.</p>
+<p>La ubicación de los paseos, las fotos, los registros y los datos de tus mascotas <strong>no se usan para la
+publicidad ni se envían a nadie</strong>.</p>
 
 <h2>Ubicación</h2>
 <p>La ubicación solo se usa mientras registras un paseo con GPS y con la aplicación abierta. Puedes
@@ -43,8 +59,9 @@ citas pendientes, también después de reiniciar. El aviso no incluye nombres ni
 <ul>
 <li><strong>Ubicación</strong> (aproximada y precisa): para los paseos con GPS, solo si lo activas.</li>
 <li><strong>Notificaciones e inicio del dispositivo</strong>: para el aviso opcional de la agenda.</li>
+<li><strong>Internet, estado de la red e identificador de publicidad</strong>: solo para los anuncios.</li>
 </ul>
-<p>La aplicación <strong>no pide permiso de internet</strong>. Las fotos se eligen con el selector de
+<p>Las fotos se eligen con el selector de
 Android: no pide permiso para leer tu galería ni para usar la cámara por su cuenta.</p>
 
 <h2>Otras aplicaciones</h2>
