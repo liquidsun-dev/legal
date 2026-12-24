@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# ⚠️ La versión en inglés (mesadesol-en.html) se mantiene a mano: si cambias este texto, cámbiala también.
 # Política de privacidad de Mesa de Sol (C:\dev\liquid-sun-social) con la plantilla de gen.py. Genera mesadesol.html y la añade al índice.
 from pathlib import Path
 here = Path(__file__).parent
@@ -9,6 +10,7 @@ exec(src[src.index('PAG = """'):src.index('IDX = """')], g)
 MARCA, TITULAR, EMAIL, CSS, DERECHOS, MENORES, CAMBIOS, PAG = (g[k] for k in "MARCA TITULAR EMAIL CSS DERECHOS MENORES CAMBIOS PAG".split())
 NOMBRE, CLAIM = "Mesa de Sol", "Mus, Tute, Brisca, Chinchón y Guiñote con la baraja española."
 CUERPO = """
+<p class="sub"><a href="./mesadesol-en.html">English version</a></p>
 <h2>Resumen</h2>
 <div class="box">
 <p><strong>Tus partidas y ajustes se guardan en tu teléfono.</strong> No hay cuenta de usuario ni servidor nuestro: no recibimos ni vemos ningún dato tuyo.</p>
