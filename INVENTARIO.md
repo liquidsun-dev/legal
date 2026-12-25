@@ -76,3 +76,4 @@
 | 2026-12-23 | Petwise pasa a llamarse **Petnario** (`petnario.html`, `com.liquidsun.petnario`). Publicada el 23-12. `petwise.html` se queda sin enlazar | — |
 | 2026-12-23 | **Petnario** con anuncios (versión 73): AdMob, consentimiento y datos que trata Google. Lo del móvil sigue sin salir de él | — |
 | 2026-12-23 | Ping Silver: política rehecha a lo que hace la app (sin fotos ni comunidad, con lo que recoge AdMob) y versión inglesa `pingsilver-en.html`. Aviso en `gen.py`: al ejecutarlo borra del índice las apps de los otros generadores | igual |
+| 2026-12-25 | Política de **Guarda Garantías** (`garantias.html`, `com.liquidsun.garantias`): compras y fotos solo en el móvil, lectura del ticket en el teléfono (ML Kit), AdMob y pago único Pro | igual |
