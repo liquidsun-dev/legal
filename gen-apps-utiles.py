@@ -41,6 +41,9 @@ APPS = [
  dict(slug="decide", pkg="com.liquidsun.decide", es="Decide Bien", en="Decide Well", claim="Pesa las razones a favor y en contra y te pregunta después si acertaste.",
       dato=("Las decisiones, opciones y razones que escribes", "The decisions, options and reasons you write"), pro="Pro", ads=VIDEO,
       extra=("<h2>No es un consejo profesional</h2><p>La aplicación ordena lo que tú escribes. No da consejos médicos, legales ni de dinero.</p>", "<h3>Not professional advice</h3><p>The app organises what you write. It gives no medical, legal or financial advice.</p>"), aviso=True),
+ dict(slug="insiste", pkg="com.liquidsun.insiste", es="Avisa y Repite", en="Remind & Repeat", claim="Recordatorios que vuelven a sonar hasta que los marcas como hechos.", fecha="31 de diciembre de 2026",
+      dato=("Los recordatorios que escribes, con su día, su hora y si están hechos", "The reminders you write, with their day, time and whether they are done"), pro="Pro", ads=VIDEO,
+      extra=("<h2>Alarmas y recordatorios</h2><p>Si lo activas en los ajustes de Android, la aplicación usa el permiso de alarmas exactas solo para que tus recordatorios suenen a su hora. No es un producto sanitario.</p>", "<h3>Alarms and reminders</h3><p>If you turn it on in Android settings, the app uses the exact alarm permission only so that your reminders ring on time. It is not a medical device.</p>"), aviso=True),
 ]
 idx = (here / "index.html").read_text(encoding="utf-8")
 for a in APPS:
@@ -91,7 +94,7 @@ for a in APPS:
 <p>You have the right to access, rectify, erase, restrict, object to and port your data. As we hold none of it, you exercise most of these rights on your own phone. For anything else, write to <a href="mailto:{EMAIL}">{EMAIL}</a>. You can also complain to your data protection authority. The app is not directed at children. If this policy changes, the new version will be published on this page.</p>
 </div>
 """
-    pagina = PAG.format(css=CSS, marca=MARCA, nombre=a["es"], pkgtxt=f" — <code>{a['pkg']}</code>", claim=a["claim"], titular=TITULAR, email=EMAIL, fecha="26 de diciembre de 2026",
+    pagina = PAG.format(css=CSS, marca=MARCA, nombre=a["es"], pkgtxt=f" — <code>{a['pkg']}</code>", claim=a["claim"], titular=TITULAR, email=EMAIL, fecha=a.get("fecha", "26 de diciembre de 2026"),
                         cuerpo=cuerpo, derechos=DERECHOS.format(email=EMAIL), menores=MENORES, cambios=CAMBIOS + ingles)
     (here / f"{a['slug']}.html").write_text(pagina, encoding="utf-8")
     if f"./{a['slug']}.html" not in idx:
