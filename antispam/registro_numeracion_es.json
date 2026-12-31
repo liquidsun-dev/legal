@@ -1,0 +1,1244 @@
+{
+  "aviso": "Verificar contra el BOE antes de uso en produccion.",
+  "compartidos": [
+    {
+      "comparte_con": "Cadiz",
+      "nota": "Ceuta comparte el indicativo 956 con Cádiz.",
+      "prefijos": [
+        "956"
+      ],
+      "territorio": "Ceuta"
+    },
+    {
+      "comparte_con": "Malaga",
+      "nota": "Melilla comparte el indicativo 952 con Málaga.",
+      "prefijos": [
+        "952"
+      ],
+      "territorio": "Melilla"
+    }
+  ],
+  "eventos_normativos": [
+    {
+      "efecto": "Las llamadas comerciales no pueden originarse en 6XX ni 7XX.",
+      "fecha": "2025-06-29",
+      "titulo": "Prohibicion de uso comercial de rangos moviles"
+    },
+    {
+      "accion_app": "A partir de esta fecha, comercial fuera de 400 implica incumplimiento.",
+      "efecto": "Toda llamada comercial debe originarse en el rango 400.",
+      "estado": "pendiente",
+      "fecha": "2026-10-01",
+      "titulo": "Prefijo 400 obligatorio"
+    }
+  ],
+  "fuentes": [
+    "Plan Nacional de Numeracion Telefonica - Secretaria de Estado de Telecomunicaciones",
+    "CNMC - registro de atribucion de numeracion"
+  ],
+  "generado": "2026-07-28",
+  "geograficos": [
+    {
+      "ccaa": "Madrid",
+      "comparten": [],
+      "prefijo": "81",
+      "provincia": "Madrid",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "820",
+      "provincia": "Ávila",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "821",
+      "provincia": "Segovia",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Canarias",
+      "comparten": [],
+      "prefijo": "822",
+      "provincia": "Santa Cruz de Tenerife",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "823",
+      "provincia": "Salamanca",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Extremadura",
+      "comparten": [],
+      "prefijo": "824",
+      "provincia": "Badajoz",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "comparten": [],
+      "prefijo": "825",
+      "provincia": "Toledo",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "comparten": [],
+      "prefijo": "826",
+      "provincia": "Ciudad Real",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Extremadura",
+      "comparten": [],
+      "prefijo": "827",
+      "provincia": "Cáceres",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Canarias",
+      "comparten": [],
+      "prefijo": "828",
+      "provincia": "Las Palmas",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Cataluna",
+      "comparten": [],
+      "prefijo": "83",
+      "provincia": "Barcelona",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "La Rioja",
+      "comparten": [],
+      "prefijo": "841",
+      "provincia": "La Rioja",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Cantabria",
+      "comparten": [],
+      "prefijo": "842",
+      "provincia": "Cantabria",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Pais Vasco",
+      "comparten": [],
+      "prefijo": "843",
+      "provincia": "Gipuzkoa",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Pais Vasco",
+      "comparten": [],
+      "prefijo": "845",
+      "provincia": "Álava",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Pais Vasco",
+      "comparten": [],
+      "prefijo": "846",
+      "provincia": "Bizkaia",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "847",
+      "provincia": "Burgos",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Navarra",
+      "comparten": [],
+      "prefijo": "848",
+      "provincia": "Navarra",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "comparten": [],
+      "prefijo": "849",
+      "provincia": "Guadalajara",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [],
+      "prefijo": "850",
+      "provincia": "Almería",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [
+        "Melilla"
+      ],
+      "prefijo": "851",
+      "provincia": "Málaga",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [],
+      "prefijo": "853",
+      "provincia": "Jaén",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [],
+      "prefijo": "854",
+      "provincia": "Sevilla",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [
+        "Ceuta"
+      ],
+      "prefijo": "856",
+      "provincia": "Cádiz",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [],
+      "prefijo": "857",
+      "provincia": "Córdoba",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [],
+      "prefijo": "858",
+      "provincia": "Granada",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [],
+      "prefijo": "859",
+      "provincia": "Huelva",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Comunidad Valenciana",
+      "comparten": [],
+      "prefijo": "860",
+      "provincia": "Valencia",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Comunidad Valenciana",
+      "comparten": [],
+      "prefijo": "864",
+      "provincia": "Castellón",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Comunidad Valenciana",
+      "comparten": [],
+      "prefijo": "865",
+      "provincia": "Alicante",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "comparten": [],
+      "prefijo": "867",
+      "provincia": "Albacete",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Region de Murcia",
+      "comparten": [],
+      "prefijo": "868",
+      "provincia": "Murcia",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "comparten": [],
+      "prefijo": "869",
+      "provincia": "Cuenca",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Illes Balears",
+      "comparten": [],
+      "prefijo": "871",
+      "provincia": "Illes Balears",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Cataluna",
+      "comparten": [],
+      "prefijo": "872",
+      "provincia": "Girona",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Cataluna",
+      "comparten": [],
+      "prefijo": "873",
+      "provincia": "Lleida",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Aragon",
+      "comparten": [],
+      "prefijo": "874",
+      "provincia": "Huesca",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "875",
+      "provincia": "Soria",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Aragon",
+      "comparten": [],
+      "prefijo": "876",
+      "provincia": "Zaragoza",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Cataluna",
+      "comparten": [],
+      "prefijo": "877",
+      "provincia": "Tarragona",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Aragon",
+      "comparten": [],
+      "prefijo": "878",
+      "provincia": "Teruel",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "879",
+      "provincia": "Palencia",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "880",
+      "provincia": "Zamora",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Galicia",
+      "comparten": [],
+      "prefijo": "881",
+      "provincia": "A Coruña",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Galicia",
+      "comparten": [],
+      "prefijo": "882",
+      "provincia": "Lugo",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "883",
+      "provincia": "Valladolid",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Asturias",
+      "comparten": [],
+      "prefijo": "884",
+      "provincia": "Asturias",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Galicia",
+      "comparten": [],
+      "prefijo": "886",
+      "provincia": "Pontevedra",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "887",
+      "provincia": "León",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Galicia",
+      "comparten": [],
+      "prefijo": "888",
+      "provincia": "Ourense",
+      "serie": "8XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Madrid",
+      "comparten": [],
+      "prefijo": "91",
+      "provincia": "Madrid",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "920",
+      "provincia": "Ávila",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "921",
+      "provincia": "Segovia",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Canarias",
+      "comparten": [],
+      "prefijo": "922",
+      "provincia": "Santa Cruz de Tenerife",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "923",
+      "provincia": "Salamanca",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Extremadura",
+      "comparten": [],
+      "prefijo": "924",
+      "provincia": "Badajoz",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "comparten": [],
+      "prefijo": "925",
+      "provincia": "Toledo",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "comparten": [],
+      "prefijo": "926",
+      "provincia": "Ciudad Real",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Extremadura",
+      "comparten": [],
+      "prefijo": "927",
+      "provincia": "Cáceres",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Canarias",
+      "comparten": [],
+      "prefijo": "928",
+      "provincia": "Las Palmas",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Cataluna",
+      "comparten": [],
+      "prefijo": "93",
+      "provincia": "Barcelona",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "La Rioja",
+      "comparten": [],
+      "prefijo": "941",
+      "provincia": "La Rioja",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Cantabria",
+      "comparten": [],
+      "prefijo": "942",
+      "provincia": "Cantabria",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Pais Vasco",
+      "comparten": [],
+      "prefijo": "943",
+      "provincia": "Gipuzkoa",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Pais Vasco",
+      "comparten": [],
+      "prefijo": "944",
+      "provincia": "Bizkaia",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Pais Vasco",
+      "comparten": [],
+      "prefijo": "945",
+      "provincia": "Álava",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Pais Vasco",
+      "comparten": [],
+      "prefijo": "946",
+      "provincia": "Bizkaia",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "947",
+      "provincia": "Burgos",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Navarra",
+      "comparten": [],
+      "prefijo": "948",
+      "provincia": "Navarra",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "comparten": [],
+      "prefijo": "949",
+      "provincia": "Guadalajara",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [],
+      "prefijo": "950",
+      "provincia": "Almería",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [
+        "Melilla"
+      ],
+      "prefijo": "951",
+      "provincia": "Málaga",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [
+        "Melilla"
+      ],
+      "prefijo": "952",
+      "provincia": "Málaga",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [],
+      "prefijo": "953",
+      "provincia": "Jaén",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [],
+      "prefijo": "954",
+      "provincia": "Sevilla",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [],
+      "prefijo": "955",
+      "provincia": "Sevilla",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [
+        "Ceuta"
+      ],
+      "prefijo": "956",
+      "provincia": "Cádiz",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [],
+      "prefijo": "957",
+      "provincia": "Córdoba",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [],
+      "prefijo": "958",
+      "provincia": "Granada",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Andalucia",
+      "comparten": [],
+      "prefijo": "959",
+      "provincia": "Huelva",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Comunidad Valenciana",
+      "comparten": [],
+      "prefijo": "960",
+      "provincia": "Valencia",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Comunidad Valenciana",
+      "comparten": [],
+      "prefijo": "961",
+      "provincia": "Valencia",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Comunidad Valenciana",
+      "comparten": [],
+      "prefijo": "962",
+      "provincia": "Valencia",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Comunidad Valenciana",
+      "comparten": [],
+      "prefijo": "963",
+      "provincia": "Valencia",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Comunidad Valenciana",
+      "comparten": [],
+      "prefijo": "964",
+      "provincia": "Castellón",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Comunidad Valenciana",
+      "comparten": [],
+      "prefijo": "965",
+      "provincia": "Alicante",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Comunidad Valenciana",
+      "comparten": [],
+      "prefijo": "966",
+      "provincia": "Alicante",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "comparten": [],
+      "prefijo": "967",
+      "provincia": "Albacete",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Region de Murcia",
+      "comparten": [],
+      "prefijo": "968",
+      "provincia": "Murcia",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "comparten": [],
+      "prefijo": "969",
+      "provincia": "Cuenca",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Illes Balears",
+      "comparten": [],
+      "prefijo": "971",
+      "provincia": "Illes Balears",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Cataluna",
+      "comparten": [],
+      "prefijo": "972",
+      "provincia": "Girona",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Cataluna",
+      "comparten": [],
+      "prefijo": "973",
+      "provincia": "Lleida",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Aragon",
+      "comparten": [],
+      "prefijo": "974",
+      "provincia": "Huesca",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "975",
+      "provincia": "Soria",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Aragon",
+      "comparten": [],
+      "prefijo": "976",
+      "provincia": "Zaragoza",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Cataluna",
+      "comparten": [],
+      "prefijo": "977",
+      "provincia": "Tarragona",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Aragon",
+      "comparten": [],
+      "prefijo": "978",
+      "provincia": "Teruel",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "979",
+      "provincia": "Palencia",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "980",
+      "provincia": "Zamora",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Galicia",
+      "comparten": [],
+      "prefijo": "981",
+      "provincia": "A Coruña",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Galicia",
+      "comparten": [],
+      "prefijo": "982",
+      "provincia": "Lugo",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "983",
+      "provincia": "Valladolid",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Asturias",
+      "comparten": [],
+      "prefijo": "984",
+      "provincia": "Asturias",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Asturias",
+      "comparten": [],
+      "prefijo": "985",
+      "provincia": "Asturias",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Galicia",
+      "comparten": [],
+      "prefijo": "986",
+      "provincia": "Pontevedra",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Castilla y Leon",
+      "comparten": [],
+      "prefijo": "987",
+      "provincia": "León",
+      "serie": "9XX",
+      "tipo": "geografico"
+    },
+    {
+      "ccaa": "Galicia",
+      "comparten": [],
+      "prefijo": "988",
+      "provincia": "Ourense",
+      "serie": "9XX",
+      "tipo": "geografico"
+    }
+  ],
+  "indicativo_pais": "+34",
+  "longitud_nacional": 9,
+  "numeros_cortos": [
+    {
+      "entrante_esperada": false,
+      "etiqueta": "Emergencias",
+      "fraude": 55,
+      "nota": "Puede existir devolución de llamada legítima, pero es infrecuente.",
+      "numero": "112",
+      "tipo": "emergencia"
+    },
+    {
+      "entrante_esperada": false,
+      "etiqueta": "Emergencias sanitarias",
+      "fraude": 55,
+      "nota": "",
+      "numero": "061",
+      "tipo": "emergencia"
+    },
+    {
+      "entrante_esperada": false,
+      "etiqueta": "Guardia Civil",
+      "fraude": 55,
+      "nota": "",
+      "numero": "062",
+      "tipo": "emergencia"
+    },
+    {
+      "entrante_esperada": false,
+      "etiqueta": "Policía Nacional",
+      "fraude": 55,
+      "nota": "Suplantado con frecuencia en estafas de falso agente.",
+      "numero": "091",
+      "tipo": "emergencia"
+    },
+    {
+      "entrante_esperada": false,
+      "etiqueta": "Policía Local",
+      "fraude": 55,
+      "nota": "",
+      "numero": "092",
+      "tipo": "emergencia"
+    },
+    {
+      "entrante_esperada": false,
+      "etiqueta": "Bomberos",
+      "fraude": 55,
+      "nota": "",
+      "numero": "080",
+      "tipo": "emergencia"
+    },
+    {
+      "entrante_esperada": false,
+      "etiqueta": "Bomberos",
+      "fraude": 55,
+      "nota": "",
+      "numero": "085",
+      "tipo": "emergencia"
+    },
+    {
+      "entrante_esperada": false,
+      "etiqueta": "Atención al ciudadano",
+      "fraude": 35,
+      "nota": "",
+      "numero": "010",
+      "tipo": "administracion"
+    },
+    {
+      "entrante_esperada": false,
+      "etiqueta": "Atención al ciudadano",
+      "fraude": 35,
+      "nota": "",
+      "numero": "012",
+      "tipo": "administracion"
+    },
+    {
+      "entrante_esperada": false,
+      "etiqueta": "Atención a víctimas de violencia de género",
+      "fraude": 30,
+      "nota": "",
+      "numero": "016",
+      "tipo": "social"
+    },
+    {
+      "entrante_esperada": false,
+      "etiqueta": "Atención al cliente de operador",
+      "fraude": 40,
+      "nota": "Solo debería contactarte si eres cliente de ese operador.",
+      "numero": "1004",
+      "tipo": "operador"
+    }
+  ],
+  "pais": "ES",
+  "rangos_servicio": [
+    {
+      "comercial": 45,
+      "comercial_ilegal": true,
+      "entrante_esperada": false,
+      "etiqueta": "Servicio de información",
+      "fraude": 75,
+      "nota": "Servicios de consulta telefónica de coste elevado. Entrante es anómalo.",
+      "prefijo": "118",
+      "tipo": "informacion"
+    },
+    {
+      "comercial": 95,
+      "comercial_ilegal": false,
+      "entrante_esperada": true,
+      "etiqueta": "Llamada comercial",
+      "fraude": 10,
+      "nota": "Rango obligatorio para llamadas comerciales desde el 17 de octubre de 2026.",
+      "prefijo": "400",
+      "tipo": "comercial"
+    },
+    {
+      "comercial": 60,
+      "comercial_ilegal": false,
+      "entrante_esperada": true,
+      "etiqueta": "Número gratuito",
+      "fraude": 15,
+      "nota": "",
+      "prefijo": "800",
+      "tipo": "gratuito"
+    },
+    {
+      "comercial": 40,
+      "comercial_ilegal": true,
+      "entrante_esperada": false,
+      "etiqueta": "Tarificación adicional",
+      "fraude": 90,
+      "nota": "Servicios para adultos. Nunca debería originar una llamada hacia el usuario.",
+      "prefijo": "803",
+      "tipo": "tarificacion_adicional"
+    },
+    {
+      "comercial": 40,
+      "comercial_ilegal": true,
+      "entrante_esperada": false,
+      "etiqueta": "Tarificación adicional",
+      "fraude": 90,
+      "nota": "Servicios de ocio. Nunca debería originar una llamada hacia el usuario.",
+      "prefijo": "806",
+      "tipo": "tarificacion_adicional"
+    },
+    {
+      "comercial": 40,
+      "comercial_ilegal": true,
+      "entrante_esperada": false,
+      "etiqueta": "Tarificación adicional",
+      "fraude": 90,
+      "nota": "Servicios profesionales. Nunca debería originar una llamada hacia el usuario.",
+      "prefijo": "807",
+      "tipo": "tarificacion_adicional"
+    },
+    {
+      "comercial": 60,
+      "comercial_ilegal": false,
+      "entrante_esperada": true,
+      "etiqueta": "Número gratuito",
+      "fraude": 15,
+      "nota": "Habitual en atención al cliente y campañas comerciales legales.",
+      "prefijo": "900",
+      "tipo": "gratuito"
+    },
+    {
+      "comercial": 55,
+      "comercial_ilegal": false,
+      "entrante_esperada": true,
+      "etiqueta": "Coste compartido",
+      "fraude": 20,
+      "nota": "",
+      "prefijo": "901",
+      "tipo": "coste_compartido"
+    },
+    {
+      "comercial": 55,
+      "comercial_ilegal": false,
+      "entrante_esperada": true,
+      "etiqueta": "Coste compartido",
+      "fraude": 20,
+      "nota": "Rango en retroceso; su uso en atención al cliente está restringido.",
+      "prefijo": "902",
+      "tipo": "coste_compartido"
+    },
+    {
+      "comercial": 50,
+      "comercial_ilegal": true,
+      "entrante_esperada": false,
+      "etiqueta": "Llamadas masivas",
+      "fraude": 70,
+      "nota": "Rango de destino para televoto y concursos. Entrante es anómalo.",
+      "prefijo": "905",
+      "tipo": "llamadas_masivas"
+    },
+    {
+      "comercial": 55,
+      "comercial_ilegal": true,
+      "entrante_esperada": true,
+      "etiqueta": "Voz nómada (VoIP)",
+      "fraude": 20,
+      "nota": "Numeración no geográfica para voz sobre IP. La usan tanto empresas legítimas como centros de llamadas.",
+      "prefijo": "51",
+      "tipo": "nomada"
+    },
+    {
+      "comercial": 10,
+      "comercial_ilegal": true,
+      "entrante_esperada": false,
+      "etiqueta": "Máquina a máquina",
+      "fraude": 60,
+      "nota": "Rango único para M2M desde julio de 2026. Una llamada de voz desde aquí no debería existir.",
+      "prefijo": "59",
+      "tipo": "m2m"
+    },
+    {
+      "comercial": 35,
+      "comercial_ilegal": false,
+      "entrante_esperada": true,
+      "etiqueta": "Numeración personal",
+      "fraude": 45,
+      "nota": "No es móvil aunque lo parezca. Redirige a otro número; oculta al titular real.",
+      "prefijo": "70",
+      "tipo": "personal"
+    },
+    {
+      "comercial": 15,
+      "comercial_ilegal": true,
+      "entrante_esperada": true,
+      "etiqueta": "Móvil",
+      "fraude": 10,
+      "nota": "Rango móvil moderno. Mismas restricciones que 6XX.",
+      "prefijo": "71",
+      "tipo": "movil"
+    },
+    {
+      "comercial": 15,
+      "comercial_ilegal": true,
+      "entrante_esperada": true,
+      "etiqueta": "Móvil",
+      "fraude": 10,
+      "nota": "",
+      "prefijo": "72",
+      "tipo": "movil"
+    },
+    {
+      "comercial": 15,
+      "comercial_ilegal": true,
+      "entrante_esperada": true,
+      "etiqueta": "Móvil",
+      "fraude": 10,
+      "nota": "",
+      "prefijo": "73",
+      "tipo": "movil"
+    },
+    {
+      "comercial": 15,
+      "comercial_ilegal": true,
+      "entrante_esperada": true,
+      "etiqueta": "Móvil",
+      "fraude": 10,
+      "nota": "",
+      "prefijo": "74",
+      "tipo": "movil"
+    },
+    {
+      "comercial": 15,
+      "comercial_ilegal": true,
+      "entrante_esperada": true,
+      "etiqueta": "Móvil",
+      "fraude": 10,
+      "nota": "Uso comercial prohibido en rangos móviles desde junio de 2025.",
+      "prefijo": "6",
+      "tipo": "movil"
+    }
+  ],
+  "reglas": [
+    {
+      "condicion": "rango.entrante_esperada == false",
+      "descripcion": "El rango no deberia originar llamadas hacia el usuario.",
+      "efecto": {
+        "fraude": "+40"
+      },
+      "id": "entrante_no_esperada"
+    },
+    {
+      "condicion": "rango.comercial_ilegal == true && perfil == 'comercial'",
+      "descripcion": "Llamada comercial desde un rango donde la ley no lo permite.",
+      "efecto": {
+        "fraude": "+15",
+        "incumplimiento": true
+      },
+      "id": "comercial_desde_rango_prohibido"
+    },
+    {
+      "condicion": "duracion_s < 3 && repeticiones >= 2",
+      "descripcion": "Llamadas de menos de tres segundos repetidas: wangiri o marcador predictivo.",
+      "efecto": {
+        "fraude": "+35"
+      },
+      "id": "duracion_muy_corta_repetida"
+    },
+    {
+      "condicion": "rango.tipo == 'operador' && !usuario.es_cliente",
+      "descripcion": "Numero corto de operador del que el usuario no es cliente.",
+      "efecto": {
+        "fraude": "+30"
+      },
+      "id": "operador_sin_relacion"
+    },
+    {
+      "condicion": "capa1.encontrado == false",
+      "descripcion": "La ausencia de rastro publico pesa distinto segun el tipo de numero.",
+      "efecto": {
+        "fraude_por_tipo": {
+          "comercial": "+45",
+          "coste_compartido": "+30",
+          "geografico": "+15",
+          "gratuito": "+30",
+          "movil": "+2",
+          "personal": "+20"
+        }
+      },
+      "id": "sin_rastro_ponderado",
+      "nota": "Un móvil sin rastro es lo normal. Un 400 o un 900 sin rastro no debería existir."
+    }
+  ],
+  "schema": 1,
+  "version": "2026.12.23"
+}
