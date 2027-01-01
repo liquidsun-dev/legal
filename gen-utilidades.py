@@ -32,7 +32,7 @@ APPS = [("Más Barato", "com.liquidsun.masbarato", "precios, cantidades y oferta
         ("Escalar Recetas", "com.liquidsun.recetas", "las recetas que guardas (nombre, ingredientes y raciones)")]
 filas = "\n".join(f"<tr><td>{n}</td><td><code>{p}</code></td><td>{d}</td></tr>" for n, p, d in APPS)
 
-APP = dict(slug="utilidades", nombre="Utilidades de Liquid Sun", pkg="", fecha="10 de diciembre de 2026",
+APP = dict(slug="utilidades", nombre="Utilidades de Liquid Sun", pkg="", fecha="1 de enero de 2027",
  claim="Más Barato, Factura Autónomo, Días Hábiles, Consumo Eléctrico, Dividir Cuenta, Tallas, Intervalos, Lupa con Luz, Luna, Hora Dorada, Decibelios, Nivel, Cuenta Atrás, Adjuntos de Trámite, Marcador de Mesa, Luxómetro, Detector de Imanes y Metales, Temporizadores de Cocina, Dónde Aparqué y Escalar Recetas.",
  cuerpo=f"""
 <h2>Resumen</h2>
@@ -64,7 +64,10 @@ la posición del coche se abre en la aplicación de mapas que elijas. Si haces u
 la cámara de Android, se reduce y se guarda solo en el almacenamiento de la aplicación.</p>
 
 <h2>Adjuntos de Trámite: tus fotos</h2>
-<p>Adjuntos de Trámite usa solo las fotos que tú eliges o haces para crear el PDF en el teléfono. Las
+<p>El botón <em>Escanear documento</em> abre el escáner de los servicios de Google Play (Google ML Kit), que
+recorta y endereza las páginas <strong>en el propio teléfono</strong>: el documento no se envía a ningún sitio. ML Kit
+puede enviar a Google datos técnicos de uso y rendimiento (modelo de móvil, versión, errores), sin el contenido de la imagen.</p>
+<p>Adjuntos de Trámite usa solo las páginas que escaneas, las fotos que eliges o haces y los PDF que abres para crear el PDF en el teléfono. Las
 fotos y el PDF no se envían a ningún sitio: el PDF se guarda en tu carpeta de Descargas o se entrega al
 menú <em>Compartir</em> de Android cuando tú lo pides.</p>
 
